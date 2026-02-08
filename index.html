@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Forever Proposal ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb,#a6c1ee);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'Poppins',sans-serif;
+    overflow:hidden;
+}
+
+.card{
+    background:rgba(255,255,255,0.25);
+    backdrop-filter: blur(10px);
+    border-radius:25px;
+    padding:40px 30px;
+    width:85%;
+    max-width:650px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+    animation: fadeIn 2s ease;
+}
+
+h1{
+    font-family:'Great Vibes',cursive;
+    font-size:52px;
+    color:#fff;
+    margin-bottom:15px;
+    animation: glow 2s infinite alternate;
+}
+
+.poem{
+    color:#fff;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.line{
+    opacity:0;
+    animation: typeIn 1s forwards;
+}
+
+.line:nth-child(1){animation-delay:0.5s;}
+.line:nth-child(2){animation-delay:1.5s;}
+.line:nth-child(3){animation-delay:2.5s;}
+.line:nth-child(4){animation-delay:3.5s;}
+.line:nth-child(5){animation-delay:4.5s;}
+.line:nth-child(6){animation-delay:5.5s;}
+.line:nth-child(7){animation-delay:6.5s;}
+
+.signature{
+    margin-top:25px;
+    font-size:20px;
+    color:#fff;
+    font-weight:600;
+}
+
+.heart{
+    position:absolute;
+    width:20px;
+    height:20px;
+    background:red;
+    transform:rotate(45deg);
+    animation: float 6s infinite ease-in;
+}
+
+.heart::before,.heart::after{
+    content:"";
+    width:20px;
+    height:20px;
+    background:red;
+    border-radius:50%;
+    position:absolute;
+}
+
+.heart::before{top:-10px;left:0;}
+.heart::after{left:-10px;top:0;}
+
+@keyframes fadeIn{
+    from{opacity:0;transform:scale(0.9);}to{opacity:1;transform:scale(1);}
+}
+
+@keyframes glow{
+    from{text-shadow:0 0 10px #fff;}to{text-shadow:0 0 25px #ff4d6d;}
+}
+
+@keyframes typeIn{
+    from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes float{
+    0%{bottom:-50px;opacity:0;}
+    50%{opacity:1;}
+    100%{bottom:110%;opacity:0;}
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>My Forever Love ❤️</h1>
+    <div class="poem">
+        <div class="line">From a million hearts in this endless world 🧿💕🫂😊,</div>
+        <div class="line">Fate chose yours to beat with mine 🍭🍫🥰😘💕🧿.</div>
+        <div class="line">In every smile, I find my peace 💕😘🧿,</div>
+        <div class="line">In every tear, I find my strength 🫂❤️😊.</div>
+        <div class="line">You are not just my love, you are my home 🫂😘🫂,</div>
+        <div class="line">My prayer, my forever, my always❤️😘🫂.</div>
+        <div class="line">Even in every lifetime, I would still choose you. 💍</div>
+        <div class="line">i love you sooo much maru cutu cutu paru baby vandri bachu golu molu betu🫂🫂🫂🧿🧿😘💕😘😘</div>
+    </div>
+    <div class="signature">— Yours pgl monkeyy🫂🫂😘💕😊❤️ ❤️</div>
+</div>
+
+<script>
+function createHeart(){
+    const heart=document.createElement('div');
+    heart.className='heart';
+    heart.style.left=Math.random()*100+'vw';
+    heart.style.animationDuration=(4+Math.random()*4)+'s';
+    document.body.appendChild(heart);
+    setTimeout(()=>{heart.remove();},8000);
+}
+
+setInterval(createHeart,600);
+</script>
+
+</body>
+</html>
